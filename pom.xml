@@ -1,0 +1,29 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>io.github.poyeshsoftware</groupId>
+  <artifactId>decimal-inspector</artifactId>
+  <version>1.0.0</version>
+  <name>Decimal Inspector</name>
+  <description>Strict decimal import with competing separator interpretations, exact values and row diagnostics.</description>
+  <url>https://github.com/poyeshsoftware/decimal-inspector</url>
+  <licenses><license><name>MIT License</name><url>https://opensource.org/license/mit/</url></license></licenses>
+  <developers><developer><id>poyeshsoftware</id><name>poyeshsoftware</name><url>https://github.com/poyeshsoftware</url></developer></developers>
+  <scm>
+    <connection>scm:git:https://github.com/poyeshsoftware/decimal-inspector.git</connection>
+    <developerConnection>scm:git:ssh://git@github.com/poyeshsoftware/decimal-inspector.git</developerConnection>
+    <url>https://github.com/poyeshsoftware/decimal-inspector</url>
+  </scm>
+  <properties>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <maven.compiler.release>17</maven.compiler.release>
+  </properties>
+  <dependencies>
+    <dependency><groupId>org.junit.jupiter</groupId><artifactId>junit-jupiter</artifactId><version>5.11.4</version><scope>test</scope></dependency>
+  </dependencies>
+  <build><plugins>
+    <plugin><artifactId>maven-compiler-plugin</artifactId><version>3.13.0</version></plugin>
+    <plugin><artifactId>maven-surefire-plugin</artifactId><version>3.5.2</version></plugin>
+    <plugin><artifactId>maven-source-plugin</artifactId><version>3.3.1</version><executions><execution><goals><goal>jar-no-fork</goal></goals></execution></executions></plugin>
+    <plugin><artifactId>maven-javadoc-plugin</artifactId><version>3.11.2</version><executions><execution><goals><goal>jar</goal></goals></execution></executions></plugin>
+  </plugins></build>
+</project>
